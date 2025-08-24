@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background: #f7f7f7; }
+header { padding: 1em; background: #444; color: white; }
+form { display: flex; flex-direction: column; width: 300px; margin: 2em auto; }
+input, select, button { margin: 0.5em 0; padding: 0.7em; border-radius: 8px; border: 1px solid #ccc; }
+nav { background: #eee; padding: 1em; display: flex; gap: 1em; justify-content: center; }
+.cv-preview { background: white; padding: 2em; margin: 2em; border-radius: 8px; box-shadow: 0 0 5px rgba(0,0,0,0.2); }
